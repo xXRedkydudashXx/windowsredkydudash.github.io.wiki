@@ -4,7 +4,7 @@ Here is all of the exclusif JS functions from Windows Redkydudash.
 Used to create red virtual windows.
 
 Functions
-## CreateWindow(Width, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, BodyText, MessageIcon, MarginLeft, MarginTop, Button1, Button1Function, PlaySound)
+## CreateWindow(Width, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, BodyText, MessageIcon, MarginLeft, MarginTop, Button1, Button1Function, Button2, Button2Function, PlaySound)
 
 * Width: the width of the window
 * Id: a id that can be used for purpose
@@ -20,8 +20,10 @@ Functions
 `"information"`: info bubble icon
 `"question"`:  question bubble icon
 * MarginLeft/MarginTop: the position of the window. if set `false`
-* Button1: the text inside the center button
-* Button1Function: the function of the button. for now, only 1 / 5 and 10 work but in the futur, js functions will work.
+* Button1: the text inside the center button, put `null` to have no center button
+* Button1Function: the function of the button. for now, only 1 and 10 work but in the futur, js functions will work.
+* Button2: the text inside the right button, put `null` to have no left button
+* Button2Function: the function of the button. for now, only 1 and 10 work but in the futur, js functions will work.
 * PlaySound: if there's a message icon then a sound will be played if set to `true`. the sounds are:
 `"error"`: critial error sound
 `"warning"`: error sound
