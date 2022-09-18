@@ -31,7 +31,7 @@ This functions is used to create window that will show in the screen.
 `"warning"`: error sound
 `"information"` and `"question"`: exclamation sound.
 
-## $MakeWindow(Width, Height, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, MarginLeft, MarginTop)
+## `$MakeWindow(Width, Height, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, MarginLeft, MarginTop)`
 This function create a window, and return it as a DOM element.
 Since it's return the element, it can be edited in different ways.
 
@@ -46,7 +46,7 @@ Since it's return the element, it can be edited in different ways.
 * MarginLeft: the position of the window (optional, can be edited after return)
 * MarginTop: the position of the window (optional, can be edited after return)
 
-## $MessageBox(Id, Text)
+## `$MessageBox(Id, Text)`
 A command that shows an message box in the middle of the screen. It also make sounds and shows a message in the console
 
 * Id: the number that determine the type of message box. The current working numbers are:
@@ -57,10 +57,32 @@ A command that shows an message box in the middle of the screen. It also make so
 * Text: the text that will be show both in the window and in the console
 Trivia: if the message box is a error, it will show an error in the console, if the message box is a warning, it will show an error in the warning
 
-## $Taskkill(Program)
+## `$Taskkill(Program)`
 Remove "every" elements with the same class, leads the idea of task kill a program.
 ### Warning: the function is currently in a experimental version!
 
 * Program: the program name that will begone. It can be a `className` depending of the program name.
 
 Note: Some of the "`className`" are not possible to remove, resulting an warning message box instead.
+
+
+# Others
+Others functions used by the main script.
+
+## `color4(R, G, B, A)`
+A custom function that convert RGBA into HEX code.
+The function can be used for "coloring" a css style faster and easier.
+
+* R: the color red (max: 255)
+* G: the color green (max: 255)
+* B: the color blue (max: 255)
+* A: the alpha of the color (max: 255)
+
+## `$Notify(Title, Text)`
+A function that creates a 'white-red' notification balloon in the top-left of the screen.
+### Warning: the function is currently in a experimental version!
+
+* Title: the title of the balloon
+* Text: the inner text of the balloon
+
+Note: Double-click the balloon to make him vanish.
