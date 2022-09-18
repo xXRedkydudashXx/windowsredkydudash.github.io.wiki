@@ -5,6 +5,8 @@ Used to create red virtual windows.
 
 Functions
 ## CreateWindow(Width, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, BodyText, MessageIcon, MarginLeft, MarginTop, Button1, Button1Function, Button2, Button2Function, PlaySound)
+This functions is used to create window that will show in the screen.
+### Warning: this function is now obsolete in the main functions, it will no longer be used, use `$MakeWindow` instead.
 
 * Width: the width of the window
 * Id: a id that can be used for purpose
@@ -25,6 +27,40 @@ Functions
 * Button2: the text inside the right button, put `null` to have no left button
 * Button2Function: the function of the button. for now, only 1 and 10 work but in the futur, js functions will work.
 * PlaySound: if there's a message icon then a sound will be played if set to `true`. the sounds are:
-`"error"`: critial error sound
+`"error"`: critical error sound
 `"warning"`: error sound
 `"information"` and `"question"`: exclamation sound.
+
+## $MakeWindow(Width, Height, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, MarginLeft, MarginTop)
+This function create a window, and return it as a DOM element.
+Since it's return the element, it can be edited in different ways.
+
+* Width: the width of the window
+* Height: the height of the window (can be removed after return)
+* Id: the id of the window
+* Title: the title of the window
+* HasCloseButton: determine by true/false if the window has a close button (work automatically)
+* HasMinimizeButton: determine by true/false if the window has a minimize button (doesn't work manually)
+* HasMaximizeButton: determine by true/false if the window has a maximize button (doesn't work manually)
+* HasHelpButton: determine by true/false if the window has a help button (doesn't work manually)
+* MarginLeft: the position of the window (optional, can be edited after return)
+* MarginTop: the position of the window (optional, can be edited after return)
+
+## $MessageBox(Id, Text)
+A command that shows an message box in the middle of the screen. It also make sounds and shows a message in the console
+
+* Id: the number that determine the type of message box. The current working numbers are:
+1. Message (Icon: Information, Sound: Exclamation)
+2. Information (Icon: Question, Sound: Exclamation)
+3. Error (Icon: Error, Sound: Critical)
+4. Warning (Icon: Warning, Sound: Error)
+* Text: the text that will be show both in the window and in the console
+Trivia: if the message box is a error, it will show an error in the console, if the message box is a warning, it will show an error in the warning
+
+## $Taskkill(Program)
+Remove "every" elements with the same class, leads the idea of task kill a program.
+### Warning: the function is currently in a experimental version!
+
+* Program: the program name that will begone. It can be a `className` depending of the program name.
+
+Note: Some of the "`className`" are not possible to remove, resulting an warning message box instead.
