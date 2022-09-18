@@ -69,6 +69,12 @@ Note: Some of the "`className`" are not possible to remove, resulting an warning
 # Others
 Others functions used by the main script.
 
+## `AddText(text, tclass, tid)` & `AddWhiteText(text, tclass, tid)`
+A simple function used to create `<p>` faster and easier.
+* text: the showen text
+* tclass: a class gived to the element (optinal)
+* tid: a id gived to the element (optinal)
+
 ## `color4(R, G, B, A)`
 A custom function that convert RGBA into HEX code.
 The function can be used for "coloring" a css style faster and easier.
@@ -86,3 +92,22 @@ A function that creates a 'white-red' notification balloon in the top-left of th
 * Text: the inner text of the balloon
 
 Note: Double-click the balloon to make him vanish.
+
+
+# Examples
+
+An exemple of how to use $MakeWindow:
+```console.log("System 33 Ready!")
+const MyWindow = $MakeWindow("150px", "100px", "MyWindow", "Title", true, true, false, false)
+const Para = AddText("Hello world!")
+Para.style.fontSize = "20px"
+MyWindow.querySelector(".window-body").appendChild(Para)
+document.body.appendChild(MyWindow)
+// This exemple create a window that has "Hello world!" in it.
+```
+
+An exemple of how to use $Notify:
+```
+$Notify("Information", "The current time of day is "+document.getElementById("date-time").innerHTML)
+// This exemple shows the time of day (taken from the time in the taskbar)
+```
