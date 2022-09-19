@@ -126,3 +126,9 @@ WindowHelp.onclick = function(){
 document.body.appendChild(MyWindow)
 // This example create a window with a iframe in it, and create a message box when the help button is clicked.
 ```
+
+An other & advanced use of $Notify:
+```
+$Notify('<img src="C/Assets/System33/Icons/WinRedkyExclusif/info.png" width="10"> Important Message','You learned how to put images in balloon.')
+// This example create a balloon tip with an small image in the title.
+```
