@@ -31,7 +31,7 @@ This functions is used to create window that will show in the screen.
 `"warning"`: error sound
 `"information"` and `"question"`: exclamation sound.
 
-## `$MakeWindow(Width, Height, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, MarginLeft, MarginTop)`
+## `$MakeWindow(Width, Height, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, Draggable, MarginLeft, MarginTop)`
 This function create a window, and return it as a DOM element.
 Since it's return the element, it can be edited in different ways.
 
@@ -43,8 +43,12 @@ Since it's return the element, it can be edited in different ways.
 * HasMinimizeButton: determine by true/false if the window has a minimize button (doesn't work manually)
 * HasMaximizeButton: determine by true/false if the window has a maximize button (doesn't work manually)
 * HasHelpButton: determine by true/false if the window has a help button (doesn't work manually)
+* Draggable: true/false determine if yes or no the window can be draggable (currently in W.I.P.)
 * MarginLeft: the position of the window (optional, can be edited after return)
 * MarginTop: the position of the window (optional, can be edited after return)
+
+The function has a ``return``, meaning you can get the window with `const` and use it to edit it in different ways.
+Note: if you want to add things inside the window, be shure to get the `window-body`, otherise, it can cause troubles with the inside of the window.
 
 ## `$MessageBox(Id, Text)`
 A command that shows an message box in the middle of the screen. It also make sounds and shows a message in the console
@@ -91,13 +95,10 @@ A function that creates a 'white-red' notification balloon in the top-left of th
 * Title: the title of the balloon
 * Text: the inner text of the balloon
 
-Note: Double-click the balloon to make him vanish.
-
-
 # Examples
 
 An example of how to use $MakeWindow:
-```console.log("System 33 Ready!")
+```
 const MyWindow = $MakeWindow("150px", "100px", "MyWindow", "Title", true, true, false, false)
 const Para = AddText("Hello world!")
 Para.style.fontSize = "20px"
@@ -118,6 +119,7 @@ const MyWindow = $MakeWindow("200px", "200px", "MyIFrameWindow", "Title", true, 
 const IFrame = document.createElement("iframe")
 IFrame.style.width = "100%"
 IFrame.style.height = "110%"
+IFrame.src = "https://example.com/"
 MyWindow.querySelector(".window-body").appendChild(IFrame)
 var WindowHelp = MyWindow.querySelector('[aria-label="Help"]')
 WindowHelp.onclick = function(){
