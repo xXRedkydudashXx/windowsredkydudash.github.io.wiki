@@ -1,9 +1,23 @@
 Here is all of the exclusif JS functions from Windows Redkydudash.
 
+When a function has a `$` in it, this means it's a "System Function", a function used by the system33.
+
+# Applications
+Used to make applications
+
+## $Shortcut()
+Used to create a shortcut that will execute an function:
+```$Shortcut(Name, Image, Left, Top, Function)```
+
+* Name: the name of the shortcut
+* Image: the image of the shortcut.
+* Left/Top: the position left/top of the shortcut
+* Function: set a function and it will be executed when the shortcut is double-clicked (Optional).
+
+
 # Windows
 Used to create red virtual windows.
 
-Functions
 ## CreateWindow(Width, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, BodyText, MessageIcon, MarginLeft, MarginTop, Button1, Button1Function, Button2, Button2Function, PlaySound)
 This functions is used to create window that will show in the screen.
 ### Warning: this function is now obsolete in the main functions, it will no longer be used, use `$MakeWindow` instead.
@@ -133,4 +147,9 @@ An other & advanced use of $Notify:
 ```
 $Notify('<img src="C/Assets/System33/Icons/WinRedkyExclusif/info.png" width="10"> Important Message','You learned how to put images in balloon.')
 // This example create a balloon tip with an small image in the title.
+```
+
+A way to use $Shortcut:
+```
+$Shortcut("Test", "C/Assets/System33/Icons/WinRedkyExclusif/text-file.png", 0, function(){$Notify("Information", "This is a test")})
 ```
