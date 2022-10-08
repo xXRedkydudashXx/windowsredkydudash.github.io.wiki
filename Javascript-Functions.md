@@ -45,9 +45,9 @@ This functions is used to create window that will show in the screen.
 `"warning"`: error sound
 `"information"` and `"question"`: exclamation sound.
 
-## `$MakeWindow(Width, Height, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, Draggable, MarginLeft, MarginTop)`
-This function create a window, and return it as a DOM element.
-Since it's return the element, it can be edited in different ways.
+## `$MakeWindow()`
+This function create a window.
+```$MakeWindow(Width, Height, Id, Title, HasCloseButton, HasMinimizeButton, HasMaximizeButton, HasHelpButton, Draggable, MarginLeft, MarginTop)```
 
 * Width: the width of the window
 * Height: the height of the window (can be removed after return)
@@ -102,12 +102,12 @@ The function can be used for "coloring" a css style faster and easier.
 * B: the color blue (max: 255)
 * A: the alpha of the color (max: 255)
 
-## `$Notify(Title, Text)`
+## `$Notify(Text, Title)`
 A function that creates a 'white-red' notification balloon in the top-left of the screen.
 ### Warning: the function is currently in a experimental version!
 
-* Title: the title of the balloon
 * Text: the inner text of the balloon
+* Title: the title of the balloon (Optional)
 
 # Examples
 
