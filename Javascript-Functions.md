@@ -145,11 +145,11 @@ document.body.appendChild(MyWindow)
 
 An other & advanced use of $Notify:
 ```
-$Notify('<img src="C/Assets/System33/Icons/WinRedkyExclusif/info.png" width="10"> Important Message','You learned how to put images in balloon.')
+$Notify('You learned how to put images in balloon.', '<img src="C/System33/Icons/WinRedkyExclusif/info.png" width="10"> Important Message')
 // This example create a balloon tip with an small image in the title.
 ```
 
 A way to use $Shortcut:
 ```
-$Shortcut("Test", "C/Assets/System33/Icons/WinRedkyExclusif/text-file.png", 0, function(){$Notify("Information", "This is a test")})
+$Shortcut("Test", "C/System33/Icons/WinRedkyExclusif/text-file.png", 0, function(){$Notify("Information", "This is a test")})
 ```
