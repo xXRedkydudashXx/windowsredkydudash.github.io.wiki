@@ -55,7 +55,7 @@ This function create a window.
 * Title: the title of the window
 * HasCloseButton: determine by true/false if the window has a close button (work automatically)
 * HasMinimizeButton: determine by true/false if the window has a minimize button (doesn't work manually)
-* HasMaximizeButton: determine by true/false if the window has a maximize button (doesn't work manually)
+* HasMaximizeButton: determine by true/false if the window has a maximize button (work automatically)
 * HasHelpButton: determine by true/false if the window has a help button (doesn't work manually)
 * Draggable: true/false determine if yes or no the window can be draggable (currently in W.I.P.)
 * MarginLeft: the position of the window (optional, can be edited after return)
